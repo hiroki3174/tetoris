@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Tetris</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="game-wrapper">
+            <div class="side-panel left">
+                <div class="panel-content">
+                    <h2>SCORE</h2>
+                    <div class="score-display" id="score">0</div>
+                    <h2>LEVEL</h2>
+                    <div class="level-display" id="level">1</div>
+                    <h2>LINES</h2>
+                    <div class="lines-display" id="lines">0</div>
+                </div>
+            </div>
+
+            <div class="game-area">
+                <h1 class="title">NEON TETRIS</h1>
+                <canvas id="gameCanvas"></canvas>
+                <canvas id="particleCanvas"></canvas>
+                <div class="game-over" id="gameOver">
+                    <h2>GAME OVER</h2>
+                    <p>Score: <span id="finalScore">0</span></p>
+                    <button id="restartBtn">RESTART</button>
+                </div>
+            </div>
+
+            <div class="side-panel right">
+                <div class="panel-content">
+                    <h2>NEXT</h2>
+                    <canvas id="nextCanvas"></canvas>
+                    <div class="controls-info">
+                        <h3>CONTROLS</h3>
+                        <p>← → : Move</p>
+                        <p>↑ : Rotate</p>
+                        <p>↓ : Soft Drop</p>
+                        <p>SPACE : Hard Drop</p>
+                        <p>P : Pause</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
